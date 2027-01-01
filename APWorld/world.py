@@ -4,9 +4,13 @@ import logging
 
 from worlds.AutoWorld import World
 
-from . import items, locations, regions, rules, web_world
+from . import web_world
 from . import options as mhwilds_options
 
+from . import items
+from . import locations
+from . import regions
+from . import rules
 from .data.monsters import MONSTERS
 from .data.weapons import WEAPONS
 
