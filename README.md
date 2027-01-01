@@ -1,14 +1,18 @@
 # Monster Hunter Wilds Archipelago
 
-Lorem Ipsum
+Currently does not include any actual game client, so it's not fully playable without manually sending checks via the console. It's intended for you to have a save file that has beaten HR Zoh Shia. As of right now, this doesn't include any frenzied, arch-tempered or title update monsters (Mizu, Lagi, Seregios, Omega, Gog). Guardian monsters are separate from their base forms, including G. Arkveld.
+
+Currently, when you generate the rando, every license from the Windward Plains is unlocked, meaning you can hunt those monsters from the beginning. Additionally, this means if you unlock another map one appears on, you may immediately hunt any of these monsters. For example, Doshaguma, who appears in the Plains, Forest, and Wyveria, can be hunted immediately, and can be hunted in other locations once they have been unlocked. A deeper explanation of how items and checks are sent out is in the following section.
+
+This is in a super early state, I hope to add more functionality, items, traps, buffs, monsters, and more over time!
 
 ## Items
 ### Weapons
-Weapons are soft-locked behind a weapon license. Initially, you'll be given one weapon, which is displayed in the generation log. Weapon licenses are turned into multiworld items and can thus be found in anyone's world.
+Weapons are soft-locked behind a weapon license. Initially, you'll be given one weapon, which is displayed in the generation log. Weapon licenses are turned into multiworld items and can thus be found in anyone's world. Which weapon you use has no effect on checks.
 
 ### Monsters
 In order to hunt a monster, you need 2 things:
-1. Access to the region it can be found in. I'd recommend pulling up a list of where each monster can spawn, or looking at the `!missing` command.
+1. Access to the region it can be found in. I'd recommend pulling up a list of where each monster can spawn, or looking at the `!missing` command, as there are a few that aren't necessarily obvious.
 2. Its hunting license. Each monster has its own license which allows for hunting it in any location.
 
 ### Filler, Buffs & Traps
@@ -19,7 +23,7 @@ Currently, these don't actually do anything, but these include:
 **Traps**
 - "On the Edge" - reduce health to 1, replace everything with red recoverable health. Should probably be renamed.
 
-There is currently no infinite "fluff" filler item, but something like "Guild Reputation" would work.
+There is currently no infinite "fluff" filler item, as the pool is buffeted by buffs and traps, but something like "Guild Reputation" would work.
 
 ## Checks
 ### Monsters
@@ -27,5 +31,6 @@ Hunting a monster in each game locale it can appear in while holding its license
 
 # TODO things:
 - Add list of locales / AP regions to consistently use throughout
-- Add other options
-- 
+- Add other options like different starting locations, settings, number of checks per monster, etc.
+- Separate Zoh Shia from Wyveria by making the Dragontorch its own map? Maybe an option?
+- Quest randomizer mode?
