@@ -4,7 +4,7 @@ Currently does not include any actual game client, so it's not fully playable wi
 
 Currently, when you generate the rando, every license from the Windward Plains is unlocked, meaning you can hunt those monsters from the beginning. Additionally, this means if you unlock another map one appears on, you may immediately hunt any of these monsters. For example, Doshaguma, who appears in the Plains, Forest, and Wyveria, can be hunted immediately, and can be hunted in other locations once they have been unlocked. A deeper explanation of how items and checks are sent out is in the following section.
 
-This is in a super early state, I hope to add more functionality, items, traps, buffs, monsters, and more over time!
+This is in a super early state, I hope to add more functionality, items, traps, buffs, monsters, and more over time! There is currently no setup guide, as there is no game client, but if you *really* want to use this as a psuedo-manual, download the APWorld, install it by moving it into your `custom_worlds` folder (or double click to run it), and use the options creator to create your yaml.
 
 ## Items
 ### Weapons
@@ -29,8 +29,14 @@ There is currently no infinite "fluff" filler item, as the pool is buffeted by b
 ### Monsters
 Hunting a monster in each game locale it can appear in while holding its license sends out 2 checks. For example, Nerscylla appears in 3 locales, and has 2 AP locations per locale you can hunt it in. Thus, unlocking Nerscylla's license unlocks a total of 6 checks (assuming you have every locale it appears in).
 
-# TODO things:
+# TODO Things:
 - Add list of locales / AP regions to consistently use throughout
 - Add other options like different starting locations, settings, number of checks per monster, etc.
 - Separate Zoh Shia from Wyveria by making the Dragontorch its own map? Maybe an option?
 - Quest randomizer mode?
+- Add a template yaml
+
+# AI Disclosure & Usage
+AI (GitHub Copilot) was minimally used only to debug issues, primarily relating to logic and monsters that appear within several regions. I read through, approved, and tested via generation any code it gave.
+
+I would like to keep AI usage to a minimum with this, and I hope to make this APWorld an opportunity for me and others to learn.
